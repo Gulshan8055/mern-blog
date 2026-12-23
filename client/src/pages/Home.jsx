@@ -31,7 +31,7 @@ export default function Home() {
             <Link to="/posts" className="button button-dark">
               Explore stories <ArrowRight size={17} />
             </Link>
-            <Link to="/signup" className="text-link">
+            <Link to="/dashboard" className="text-link">
               Start writing <ArrowUpRight size={16} />
             </Link>
           </div>

@@ -35,7 +35,7 @@ export async function deleteUser(req, res) {
 export async function allComments(req, res) {
   const posts = await Post.find({ "comments.0": { $exists: true } })
     .populate("comments.user", "name email")
-    .select("title comments");
+    .select("title comment");
   res.json(
     posts.flatMap((p) =>
       p.comments.map((c) => ({

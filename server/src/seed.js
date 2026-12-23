@@ -9,26 +9,26 @@ await Post.deleteMany({});
 const password = await bcrypt.hash("Password123!", 12);
 const [admin, ava, rohan, meera] = await User.create([
   {
-    name: "Blog Admin",
+    name: "Admin",
     email: "admin@inkwell.dev",
     password,
     role: "admin",
     bio: "Curating thoughtful stories.",
   },
   {
-    name: "Ava Sharma",
+    name: "Ava",
     email: "ava@example.com",
     password,
     bio: "Frontend developer who loves clean interfaces.",
   },
   {
-    name: "Rohan Mehta",
+    name: "Rohan",
     email: "rohan@example.com",
     password,
     bio: "Building products and learning in public.",
   },
   {
-    name: "Meera Kapoor",
+    name: "Meera",
     email: "meera@example.com",
     password,
     bio: "Designer, reader, and weekend photographer.",
